@@ -1,0 +1,35 @@
+@startuml
+
+class School{
++main():
+}
+class Student{
+-name: String
+# test: int[]
+# courseGrade: String
+# getAverage(): double
+# getAverage(): double
++ getCourseGrade(): String
++ getName(): String
+}
+
+class BachelorStudent {
++ computeGrade(): void
+}
+
+class MasterStudent{
++ computeGrade(): void
+}
+class DoctorStudent{
++ computeGrade(): void
+}
+
+Student <|-- BachelorStudent
+Student <|-- MasterStudent
+Student <|-- DoctorStudent
+
+School .. Student
+School ..> Student
+Student ..> MasterStudent
+
+@enduml
